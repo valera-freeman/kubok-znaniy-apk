@@ -10,8 +10,11 @@
 
 | Файл | Для чего | Обязательно |
 |---|---|---|
-| `KubokZnaniy-phone-1.212.apk` | приложение для телефона ведущего | да |
+| `KubokZnaniy-phone-sideload-1.212.apk` | приложение для телефона ведущего: сайт kubok-znaniy.ru и GitHub, самообновление | да |
+| `KubokZnaniy-phone-1.212.apk` | то же приложение для RuStore (загружается в RuStore Console) | нет |
 | `KubokZnaniy-tv-1.53.apk` | приложение для Android TV | нет |
+
+Для установки на телефон с сайта или из GitHub берите `KubokZnaniy-phone-sideload-1.212.apk`: оно проверяет и ставит обновления само. `KubokZnaniy-phone-1.212.apk` — та же версия для RuStore (обновляется через RuStore).
 
 Текущая версия: телефон **1.212**, телевизор **1.53**.
 Требования: Android 8.0 и новее (minSdk 26) для телефона, Android 7.0 и новее (minSdk 24) для ТВ.
